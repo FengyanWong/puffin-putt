@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="950" viewBox="0 0 1500 950" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="tide" x1="0" y1="0" x2=".18" y2="1">
+      <stop stop-color="#063552"/>
+      <stop offset=".26" stop-color="#095576"/>
+      <stop offset=".78" stop-color="#0b8192"/>
+      <stop offset="1" stop-color="#0d667e"/>
+    </linearGradient>
+    <linearGradient id="deep" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#052d44" stop-opacity=".86"/>
+      <stop offset=".3" stop-color="#063651" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="shallows">
+      <stop stop-color="#4dd4b4" stop-opacity=".53"/>
+      <stop offset="1" stop-color="#30c3bd" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Ink cut into the long face of a swell. -->
+    <g id="swell">
+      <path fill="#083e5e" d="M0 15Q11 14 20 8T42 5Q53 8 67 2Q49 17 35 15Q23 14 0 15Z" opacity=".62"/>
+      <path fill="#6bdcd2" d="M-6 15Q9 13 20 6T42 3Q54 5 68 0Q54 10 38 8Q29 6 21 9Q8 16-6 15Z"/>
+      <path fill="#76ded4" d="M14 20Q25 14 38 18L31 20ZM71 4L81 0 75 4Z" opacity=".75"/>
+    </g>
+    <g id="glint">
+      <path d="M0-15Q1-3 4-2L11 0Q4 1 2 4L0 15Q-1 3-4 2L-11 0Q-2-2-2-5Z" fill="#fff9d6"/>
+      <path d="M-30 6L-15 5-5 6-19 8ZM4-7L19-9 28-9 12-6Z" fill="#abf3df"/>
+    </g>
+    <g id="shoal" fill="#064460">
+      <path id="fish" d="M0 0Q11-8 23-2L30-6 28-1 31 4 23 1Q12 7 0 0Z"/>
+      <use xlink:href="#fish" transform="translate(21 11) scale(.8)"/>
+      <use xlink:href="#fish" transform="translate(27 -12) rotate(5) scale(.7)"/>
+      <use xlink:href="#fish" transform="translate(46 -1) scale(.85)"/>
+      <use xlink:href="#fish" transform="translate(56 -19) rotate(-3) scale(.5)"/>
+      <use xlink:href="#fish" transform="translate(55 16) rotate(10) scale(.64)"/>
+      <use xlink:href="#fish" transform="translate(82 9) scale(.42)"/>
+    </g>
+    <pattern id="ripple" width="349" height="213" patternUnits="userSpaceOnUse">
+      <g fill="#8fe4d4">
+        <path d="M11 34L57 31 42 34 24 35ZM68 38L89 37 76 39ZM202 17L234 13 227 16 215 16ZM126 83L143 79 158 81 173 79 161 83 141 82Z"/>
+        <path d="M50 144L66 140 76 141 71 143ZM194 125L235 120 218 124ZM42 197L58 193 85 194 111 191 89 196 68 195Z"/>
+        <path d="M264 95L288 90 283 94 271 96ZM301 92L319 89 311 92ZM272 182L289 179 297 181 286 181ZM123 10L136 9 132 11Z"/>
+        <circle cx="47" cy="116" r="1.4"/><circle cx="30" cy="119" r="1.3"/><circle cx="167" cy="168" r="1.5"/><circle cx="147" cy="168" r="1"/><circle cx="318" cy="127" r="1.5"/>
+      </g>
+      <g fill="#064566" opacity=".87">
+        <path d="M11 39L66 35 49 40ZM194 22L251 15 234 20ZM44 149L97 141 68 148ZM246 106L293 96 272 104Z"/>
+        <path d="M2 82L35 75 25 79ZM143 134L163 130 185 131 158 134ZM296 42L320 43 286 47ZM291 200L329 196 320 199Z"/>
+      </g>
+      <use xlink:href="#swell" transform="translate(60 92) scale(.61)"/>
+      <use xlink:href="#swell" transform="translate(204 162) scale(.73 .59)"/>
+      <use xlink:href="#swell" transform="translate(218 63) scale(.47 .52)"/>
+    </pattern>
+    <g id="breaker">
+      <path fill="#69dbc7" d="M-19 43Q11 32 30 14Q45 0 62 7T89 6Q63 23 47 16Q27 34-19 43Z"/>
+      <path fill="#ceffed" d="M-14 41Q11 32 25 16Q38 1 50 4Q40 1 46-2Q51-3 54 4L61 6Q58-5 64-4Q68-3 65 6Q80 10 93 3Q77 17 58 11C47 8 39 11 33 17Q12 36-14 41Z"/>
+      <path fill="#49c8c9" d="M3 48Q18 40 23 40L50 27 72 24 53 29 33 40Z"/>
+      <g fill="#fff8da">
+        <circle cx="27" cy="5" r="2.7"/><circle cx="62" cy="-11" r="2"/><circle cx="76" cy="0" r="2.7"/><circle cx="91" cy="0" r="1.4"/><circle cx="38" cy="-3" r="1.7"/>
+      </g>
+    </g>
+    <!-- A little red-keeled fishing launch. Bow faces up. -->
+    <g id="launch">
+      <g fill="#82f1d3" opacity=".65">
+        <path d="M-18-18Q-17 45-68 180Q-23 106-7 26L-2 67 1 132 7 89 10 46Q30 117 68 178Q34 99 28 46L17-18Z"/>
+        <path d="M-26 85L-37 134-30 99ZM28 77L33 106 29 99Z"/>
+      </g>
+      <g fill="#fffbe3">
+        <path d="M-2-48C-32-29-20 20-44 79C-37 73-28 55-24 43L-26 62Q-12 33-13 13Z"/>
+        <path d="M2-48C27-32 21 6 32 38L26 30Q29 63 49 103Q31 76 21 39L19 51Q10 22 11 6Z"/>
+        <path d="M-13 28Q-16 60-33 102L-16 66-12 70-6 41-1 60 6 40 19 65 10 24Z"/>
+        <circle cx="-24" cy="10" r="2.3"/><circle cx="25" cy="-7" r="2"/><circle cx="21" cy="-14" r="1.8"/><circle cx="-29" cy="28" r="3"/>
+        <circle cx="-33" cy="43" r="1.7"/><circle cx="18" cy="52" r="2.7"/><circle cx="30" cy="64" r="2.5"/>
+      </g>
+      <path fill="#08435f" d="M4-37Q35-12 19 37Q2 43-12 36Q-20-13 4-37Z"/>
+      <g stroke="#12364c" stroke-width="2.5" stroke-linejoin="round">
+        <path fill="#e64b32" d="M0-44Q26-25 15 31Q-1 35-15 31Q-25-26 0-44Z"/>
+        <path fill="#f9cb79" d="M0-36Q19-15 11 26H-11Q-18-17 0-36Z"/>
+        <path fill="#224f65" d="M-12-14Q0-24 12-14V5H-12Z"/>
+        <rect x="-11" y="-11" width="22" height="22" rx="2" fill="#fffee7"/>
+        <path d="M-10 5H11" stroke="#df4328" stroke-width="4"/>
+        <rect x="-5" y="19" width="10" height="12" rx="1.5" fill="#326272"/>
+      </g>
+      <circle cx="0" cy="-3" r="3.5" fill="#d84e33"/><circle cy="-25" cx="0" r="2.5" fill="#fff9da"/>
+    </g>
+    <g id="buoy">
+      <ellipse cx="1" cy="4" rx="18" ry="9" fill="none" stroke="#78e0ca" stroke-width="1.6"/>
+      <ellipse cy="4" rx="12" ry="6" fill="#073951"/>
+      <circle r="9" fill="#ff5938" stroke="#133447" stroke-width="2"/>
+      <circle r="6" fill="#fdf6ce"/><circle r="3.4" fill="#f06f26"/>
+    </g>
+  </defs>
+  <path fill="url(#tide)" d="M0 0H1500V950H0Z"/>
+  <ellipse cx="1270" cy="480" rx="810" ry="670" fill="url(#shallows)"/>
+  <ellipse cx="290" cy="710" rx="740" ry="610" fill="url(#shallows)"/>
+  <g fill="#05395b" opacity=".22">
+    <path d="M0 85Q179 158 352 151T663 119Q583 166 409 181L470 186Q267 223 114 204L207 229Q80 240 0 214Z"/>
+    <path d="M1500 158Q1316 214 1096 224L1151 209Q1056 212 990 235Q1255 251 1500 187Z"/>
+    <path d="M0 321Q117 351 223 343L110 370Q170 376 345 340C224 387 115 434 0 423Z"/>
+    <path d="M1500 546Q1230 631 1078 619L1255 615Q1139 649 986 643Q1168 691 1500 605Z"/>
+    <path d="M0 791Q181 772 325 790Q158 805 92 856L204 842Q123 891 0 903Z"/>
+    <path d="M1500 738Q1388 770 1323 768Q1431 784 1500 771ZM552 950Q715 860 951 866Q763 893 729 950Z"/>
+  </g>
+  <g fill="#4dc9be" opacity=".27">
+    <path d="M0 241Q135 272 333 217L266 247 347 237Q170 286 0 262ZM0 269Q72 281 148 278L0 298Z"/>
+    <path d="M1500 273Q1391 340 1206 307Q1365 357 1500 300Z"/>
+    <path d="M0 537Q103 481 324 493L210 521Q398 472 505 498Q287 536 119 609Q236 546 302 537Q158 547 0 640Z"/>
+    <path d="M0 698Q178 625 388 580Q195 645 0 729Z"/>
+    <path d="M1500 634Q1311 696 1161 682L1268 698Q1440 689 1500 655Z"/>
+    <path d="M1500 815Q1395 847 1289 840L1325 847Q1259 858 1173 853Q1381 894 1500 846Z"/>
+  </g>
+  <g opacity=".51">
+    <use xlink:href="#shoal" transform="translate(106 543) rotate(-30) scale(.87)"/>
+    <use xlink:href="#shoal" transform="translate(174 477) rotate(-27) scale(.57)"/>
+    <use xlink:href="#shoal" transform="translate(1397 275) rotate(151) scale(.88)"/>
+    <use xlink:href="#shoal" transform="translate(418 911) rotate(14) scale(.97)"/>
+    <use xlink:href="#shoal" transform="translate(481 885) rotate(13) scale(.65)"/>
+  </g>
+  <path fill="url(#ripple)" d="M0 0H1500V950H0Z" opacity=".29"/>
+  <g opacity=".76">
+    <use xlink:href="#breaker" transform="translate(-4 569) scale(1.2 .78)"/>
+    <use xlink:href="#breaker" transform="translate(25 594) scale(.55 .43)"/>
+    <use xlink:href="#breaker" transform="translate(193 222) rotate(9) scale(.65 .42)"/>
+    <use xlink:href="#breaker" transform="translate(1495 390) rotate(-8) scale(-.86 .62)"/>
+    <use xlink:href="#breaker" transform="translate(1509 432) rotate(-8) scale(-.6 .43)"/>
+    <use xlink:href="#breaker" transform="translate(1270 903) rotate(7) scale(1.3 .8)"/>
+    <use xlink:href="#breaker" transform="translate(1180 928) scale(.78 .54)"/>
+    <use xlink:href="#breaker" transform="translate(98 920) rotate(-7) scale(.93 .62)"/>
+  </g>
+  <g opacity=".6">
+    <use xlink:href="#swell" transform="translate(119 360) rotate(8)"/>
+    <use xlink:href="#swell" transform="translate(29 379) rotate(5) scale(.66)"/>
+    <use xlink:href="#swell" transform="translate(133 715) scale(.7)"/>
+    <use xlink:href="#swell" transform="translate(1373 882) scale(1.05)"/>
+    <use xlink:href="#swell" transform="translate(1190 210) rotate(-4)"/>
+    <use xlink:href="#swell" transform="translate(1300 237) scale(.71)"/>
+    <use xlink:href="#swell" transform="translate(1365 479) rotate(-10) scale(.82)"/>
+    <use xlink:href="#swell" transform="translate(787 853) scale(1.3)"/>
+    <use xlink:href="#swell" transform="translate(864 831) scale(.7)"/>
+  </g>
+  <g opacity=".84">
+    <use xlink:href="#glint" transform="translate(82 308) scale(.72)"/>
+    <use xlink:href="#glint" transform="translate(208 630) scale(.95)"/>
+    <use xlink:href="#glint" transform="translate(231 641) scale(.39)"/>
+    <use xlink:href="#glint" transform="translate(51 806) scale(.56)"/>
+    <use xlink:href="#glint" transform="translate(612 852) scale(.62)"/>
+    <use xlink:href="#glint" transform="translate(737 912) scale(.48)"/>
+    <use xlink:href="#glint" transform="translate(1071 866) scale(.74)"/>
+    <use xlink:href="#glint" transform="translate(1330 755) scale(.4)"/>
+    <use xlink:href="#glint" transform="translate(1451 556) scale(.8)"/>
+    <use xlink:href="#glint" transform="translate(1301 382) scale(.77)"/>
+    <use xlink:href="#glint" transform="translate(1322 372) scale(.38)"/>
+    <use xlink:href="#glint" transform="translate(741 174) scale(.54)"/>
+  </g>
+  <use xlink:href="#buoy" transform="translate(102 747) scale(.85)"/>
+  <use xlink:href="#buoy" transform="translate(134 774) scale(.55)"/>
+  <use xlink:href="#launch" transform="translate(1371 633) rotate(-26) scale(.88)"/>
+  <path d="M0 0H1500V950H0Z" fill="url(#deep)"/>
+</svg>

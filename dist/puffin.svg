@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180" fill="none">
+  <title>A puffin in a mint flat cap, leaning on a putter</title>
+  <ellipse cx="98" cy="166" rx="71" ry="8" fill="#162e43" opacity=".14"/>
+  <g stroke="#13263e" stroke-width="4.1" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Webbed feet -->
+    <path fill="#f68028" d="M74 136l2 14c-11-2-23 5-26 14l9-1-2 6 10-3 1 4c9-3 16-7 21-12l-2-18Z"/>
+    <path fill="#f68028" d="M112 141l2 13c-8 0-17 6-20 13l9-1 1 5 9-4 3 4c7-4 12-8 14-11l-6-21Z"/>
+    <path fill="#ffb639" stroke="none" d="M55 161q8-10 22-8l-16 8Zm7 4 16-9-11 8Zm9 1 11-8-3 4Zm28-2q5-6 14-7l-10 6Zm7 3 12-8-6 6Zm10 0 8-8-4 6Z"/>
+    <!-- Back, tail, and white bib -->
+    <path fill="#1b3650" d="M73 72C54 83 48 109 56 130q12 29 56 23 17-1 31-13l22-1-11-9 15-2-26-24q-3-18-23-33Z"/>
+    <path fill="#fffbdf" d="M70 82c-21 16-22 52 5 65 13 7 35 6 48-3 6-13-4-47-17-54Z" stroke="none"/>
+    <path fill="#f1dba9" d="M58 128c9 11 19 15 33 14 19-1 20-20 20-34l13 34c-13 12-54 13-66-14Z" stroke="none"/>
+    <path d="M65 118q-2-8 0-13" stroke="#fff" stroke-width="5"/>
+    <path fill="#284967" d="M124 83c20 6 28 25 30 45l-8-4 3 12-10-5-1 9c-16-5-30-26-27-39 1-10 6-15 13-18Z"/>
+    <path stroke="none" fill="#385e7b" d="M120 90q16-1 24 21-15-17-29-11 1-7 5-10Z"/>
+    <path stroke="#122941" stroke-width="3" d="M123 112q2 9 8 14m2-18 8 11"/>
+    <path stroke="#c4e5dc" stroke-width="2.7" d="M117 103q1-5 5-7"/>
+    <!-- Far flipper wraps around the grip -->
+    <path fill="#24455f" d="M70 89q-9 15-21 6-8-5-13 1l4 6-5 2q9 16 25 9 8-4 10-9"/>
+    <path stroke="none" fill="#9cd0c7" d="M28 161 13 161 13 157 28 152Z"/>
+    <path d="M54 90 29 157" stroke-width="6.3"/>
+    <path d="M54 90 29 157" stroke="#b9ddd4" stroke-width="2.5"/>
+    <path d="M42 114 53 86" stroke-width="10"/>
+    <path d="M42 114 53 86" stroke="#e86b31" stroke-width="4"/>
+    <path fill="#396381" d="M12 151h19q6 0 6 5v7H11q-4 0-4-5t5-7Z"/>
+    <path fill="#d0e7dd" d="M12 153h19q4 0 4 4H10q-1-4 2-4Z" stroke="none"/>
+    <path fill="#294e69" d="M61 107q-11 4-18-2c-9 0-10-8-4-11q7-4 15 3l5 1"/>
+    <path stroke-width="2.5" d="m39 99 8 2"/>
+    <!-- Mask and cheek -->
+    <path fill="#1b3650" d="M53 44Q65 12 105 20c25 3 41 25 35 49-5 22-21 30-41 31C69 100 42 76 53 44Z"/>
+    <path fill="#fffae0" stroke-width="2.7" d="M58 57q5-19 24-20 18-4 37 10 14 10 7 26-9 20-34 19Q56 90 58 57Z"/>
+    <path fill="#f4dbaf" stroke="none" d="M124 66q-9 17-29 17l-12 7q35 4 41-24Z"/>
+    <path stroke="#dc9c69" stroke-width="2.4" d="M108 70q-4 7-11 9m18-13q-2 6-5 9"/>
+    <path d="M76 46q6-6 14-2" stroke-width="3.4"/>
+    <path fill="#f97734" stroke="none" d="M72 59 79 48q12-5 14 9l-2 13-9-5-9 2Z"/>
+    <ellipse cx="82" cy="57" rx="7.6" ry="9" fill="#13263e" stroke="none"/>
+    <circle fill="#fffcf2" stroke="none" cx="79.5" cy="54" r="3.2"/>
+    <circle fill="#9dd8ce" stroke="none" cx="85" cy="60" r="1.5"/>
+    <!-- Three colours of the bill -->
+    <path fill="#f46424" d="M21 84Q21 57 56 52q11-2 19 12l9 13q-8 14-28 12-19-4-35-5Z"/>
+    <path fill="#d84226" stroke="none" d="M25 81q32-6 54-6l-9 10q-10 4-25-1Z"/>
+    <path fill="#ffc548" stroke="none" d="M40 59q8-4 17-5L55 87l-9-2q8-15-6-26Z"/>
+    <path fill="#204260" stroke-width="2.5" d="M54 53q14-3 21 12l8 11q-3 9-20 11 5-16-9-34Z"/>
+    <path stroke="#ffe07b" stroke-width="2.8" d="M32 69q3-5 8-6M57 58q7 9 8 15"/>
+    <path d="M23 82c13-9 36 2 54-7" stroke-width="3.3"/>
+    <circle fill="#ffb939" cx="82" cy="75" r="6.2" stroke-width="3"/>
+    <!-- Stitched golf cap -->
+    <path fill="#438c85" d="M38 36c6 12 27 9 39 4l31-13-37-1Z"/>
+    <path fill="#9ee2c8" d="M39 37C49 20 80 7 107 9c18 1 31 11 35 27l-11 9Q89 29 39 37Z"/>
+    <path fill="#69bcaa" stroke="none" d="M126 17q2 7-7 11-14 6-47 5 29-1 58 10l9-8q-5-12-13-18Z"/>
+    <path fill="#488f88" stroke-width="3.3" d="M88 34q30-3 53 3l-4 12q-26-11-49-15Z"/>
+    <path stroke="#3d827f" stroke-width="2.2" d="M100 10q-17 5-21 22m22-21q14 8 17 21"/>
+    <path d="M52 30q10-7 19-9m14 2q3-5 8-6" stroke="#e5ffda" stroke-width="3.1"/>
+    <ellipse cx="101" cy="9" rx="6.8" ry="3.5" fill="#83cbbb" stroke-width="3"/>
+  </g>
+</svg>

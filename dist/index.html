@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#073d55">
+<title>Puffin Putt · Coastal mini golf</title>
+<link rel="icon" href="puffin.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="golf.js"></script>
+<script defer src="course.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<header>
+<h1><svg viewBox="0 0 52 56" aria-hidden="true"><ellipse fill="#76cf95" cx="25" cy="46" rx="23" ry="8"/><ellipse fill="#15354a" cx="17" cy="45" rx="7" ry="3"/><path d="M17 45V3" stroke="#fffbdf" stroke-width="4" stroke-linecap="round"/><path d="M19 5L50 15 19 26Z" fill="#ff6740"/><circle cx="37" cy="41" r="6" fill="#fff"/></svg>Puffin Putt</h1>
+<nav>
+<a href="../../index.html" id="collection" hidden aria-label="Collection" title="Collection"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span>Collection</span></a>
+<button id="score" aria-label="Scorecard" title="Scorecard"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18m-18 6h18M10 9v12"/></svg><span>Scorecard</span></button>
+<button id="sound" aria-label="Sound" aria-pressed="true" title="Sound"><svg viewBox="0 0 24 24"><path d="M3 9h4l6-5v16l-6-5H3Z"/><path id="waves" d="M17 8q3 4 0 8m3-11q5 7 0 14"/></svg></button>
+<button id="help" aria-label="How to play" title="How to play">?</button>
+</nav>
+</header>
+<main>
+<div class="field">
+<svg viewBox="0 0 640 640" id="course" role="img" aria-label="Mini golf island"></svg>
+<p id="tip"></p>
+</div>
+<section aria-label="Golf controls">
+<div class="intro"><div><div class="eyebrow" id="hole"></div><h2 id="name"></h2></div><img src="puffin.svg" alt=""></div>
+<div class="stats" aria-live="polite"><div>Strokes<b id="strokes"></b></div><div>Par<b id="par"></b></div><div>Best<b id="best"></b></div></div>
+<div class="bonus"><img src="feather.svg" alt="">Golden feather<span id="bonus"></span></div>
+<div class="aim"><label>Aim</label><button id="left" aria-label="Turn left">↶</button><output id="angle"></output><button id="right" aria-label="Turn right">↷</button></div>
+<div class="power"><label for="force">Power</label><output id="percent" for="force"></output></div>
+<input type="range" id="force" min="1" max="100" step="0.1">
+<div class="actions"><button id="retry" title="Restart hole (R)" aria-label="Restart hole"><svg viewBox="0 0 24 24"><path d="M4 11a8.3 8.3 0 1 1 1.7 7M4 4v7h7"/></svg></button><button class="go" id="putt">Putt</button></div>
+</section>
+</main>
+<dialog id="modal" aria-labelledby="headline"><button class="close" aria-label="Close">×</button><h2 id="headline"></h2><div id="content"></div></dialog>
+</body>
+</html>
